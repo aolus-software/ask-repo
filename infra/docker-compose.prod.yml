@@ -213,7 +213,7 @@ services:
       start_period: 5s
 
   kafka:
-    image: apache/kafka:3.9.1
+    image: apache/kafka:4.4.0
     restart: unless-stopped
     <<: *logging
     environment:
